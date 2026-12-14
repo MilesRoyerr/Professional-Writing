@@ -15,11 +15,16 @@ I'm an Information Science & Technology student at the University of Wisconsin�
 ### Leadership & Product Management
 
 - [How Leading a Student Organization Changed the Way I Think About Product Management](leadership/how-leading-a-student-organization-changed-the-way-i-think-about-product-management.md) — How rebuilding a student organization taught me lessons about understanding people, collaborating, and creating experiences that deliver value.
+- [Your Next Career Opportunity Might Be Teaching You More Than You Think](leadership/your-next-career-opportunity-might-be-teaching-you-more-than-you-think.md) — Published December 14, 2026. Explores how aspiring Product Managers can develop communication, initiative, reliability, and leadership skills outside traditional PM roles.
 
 ### Product Management
 
 - [Documentation Is a Product Skill, Not Just a Paperwork Task](product-management/documentation-is-a-product-skill-not-just-a-paperwork-task.md) — Published November 3, 2026. Explores how user stories, requirements gathering, and clear documentation help product teams understand problems and turn stakeholder needs into actionable work.
 - [Product Management Article Ideas](product-management/article-ideas.md) — A working space for future articles on communication and AI in product management.
+
+### Technology & Professional Networking
+
+- **Has the Rise of AI Ruined LinkedIn?** — Previously published on LinkedIn. The article text and original LinkedIn URL have not yet been added to this repository.
 
 ## 🔗 Connect
 
