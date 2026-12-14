@@ -15,7 +15,7 @@ I'm an Information Science & Technology student at the University of Wisconsin�
 ### Leadership & Product Management
 
 - [How Leading a Student Organization Changed the Way I Think About Product Management](leadership/how-leading-a-student-organization-changed-the-way-i-think-about-product-management.md) — How rebuilding a student organization taught me lessons about understanding people, collaborating, and creating experiences that deliver value.
-- [Your Next Career Opportunity Might Be Teaching You More Than You Think](leadership/your-next-career-opportunity-might-be-teaching-you-more-than-you-think.md) — Published December 14, 2026. Explores how aspiring Product Managers can develop communication, initiative, reliability, and leadership skills outside traditional PM roles.
+- [Your Next Career Opportunity Might Be Teaching You More Than You Think](leadership/your-next-career-opportunity-might-be-teaching-you-more-than-you-think.md) — Published December 14, 2026. Explores how aspiring Product Managers can develop communication, initiative, reliability, and leadership skills outside traditional PM roles. 
 
 ### Product Management
 
