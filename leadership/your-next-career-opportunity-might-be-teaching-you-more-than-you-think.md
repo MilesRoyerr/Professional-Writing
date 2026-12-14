@@ -2,7 +2,7 @@
 
 **Author:** Miles Royer  
 **Originally published:** December 14, 2026  
-**Category:** Leadership & Product Management
+**Category:** Leadership & Product Management 
 
 ---
 
