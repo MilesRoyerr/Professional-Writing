@@ -2,8 +2,7 @@
 
 **Author:** Miles Royer  
 **Originally published:** December 14, 2026  
-**Category:** Leadership & Product Management  
-**Original publication:** [Read the article on LinkedIn](PASTE_LINKEDIN_ARTICLE_URL)
+**Category:** Leadership & Product Management
 
 ---
 
@@ -87,6 +86,3 @@ I'm still working toward my goal of becoming a Product Manager, but I'm learning
 
 **The title might come later. The skills don't have to.**
 
----
-
-[View the original LinkedIn article](PASTE_LINKEDIN_ARTICLE_URL)
