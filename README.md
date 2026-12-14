@@ -24,7 +24,7 @@ I'm an Information Science & Technology student at the University of Wisconsin�
 
 ### Technology & Professional Networking
 
-- **Has the Rise of AI Ruined LinkedIn?** — Previously published on LinkedIn. The article text and original LinkedIn URL have not yet been added to this repository.
+- [Has the Rise of AI Ruined LinkedIn?](technology-professional-networking/has-the-rise-of-ai-ruined-linkedin.md) — Previously published on LinkedIn. The archive entry is a placeholder until the original article text and LinkedIn URL are added.
 
 ## 🔗 Connect
 
