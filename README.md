@@ -20,7 +20,7 @@ I'm an Information Science & Technology student at the University of Wisconsin�
 ### Product Management
 
 - [Documentation Is a Product Skill, Not Just a Paperwork Task](product-management/documentation-is-a-product-skill-not-just-a-paperwork-task.md) — Published November 3, 2026. Explores how user stories, requirements gathering, and clear documentation help product teams understand problems and turn stakeholder needs into actionable work.
-- [Product Management Article Ideas](product-management/article-ideas.md) — A working space for future articles on communication and AI in product management.
+- [Article Ideas & Backlog](product-management/article-ideas.md) — A working list of planned and potential topics across product management, communication, networking, leadership, and career development.
 
 ### Technology & Professional Networking
 
