@@ -20,11 +20,15 @@ I'm an Information Science & Technology student at the University of Wisconsin�
 ### Product Management
 
 - [Documentation Is a Product Skill, Not Just a Paperwork Task](product-management/documentation-is-a-product-skill-not-just-a-paperwork-task.md) — Published November 3, 2026. Explores how user stories, requirements gathering, and clear documentation help product teams understand problems and turn stakeholder needs into actionable work.
-- [Article Ideas & Backlog](product-management/article-ideas.md) — A working list of planned and potential topics across product management, communication, networking, leadership, and career development.
+
 
 ### Technology & Professional Networking
 
 - [Has the Rise of AI Ruined LinkedIn?](technology-professional-networking/has-the-rise-of-ai-ruined-linkedin.md) — Previously published on LinkedIn. The archive entry is a placeholder until the original article text and LinkedIn URL are added.
+
+## 📝 Writing Backlog
+
+- [Article Ideas & Writing Backlog](article-ideas.md) — Ideas and topics I have personally identified for future articles.
 
 ## 🔗 Connect
 
